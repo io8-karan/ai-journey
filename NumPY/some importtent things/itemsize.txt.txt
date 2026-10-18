@@ -53,3 +53,12 @@
 | Same underlying data/memory? | ❌        | ✅        |
 | New array change → original? | ❌        | ✅        |
 | Original change → new array? | ❌        | ✅        |
+
+
+reshape() → "Mujhe data ka structure/shape badalna hai."
+
+transpose() → "Mujhe axes ka order badalna hai."
+
+swapaxes() → "Mujhe do axes exchange karne hain."
+
+moveaxis() → "Mujhe ek axis ko doosri position par move karna hai."
