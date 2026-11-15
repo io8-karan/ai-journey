@@ -1,0 +1,5 @@
+Pen,41,4
+Notebook,35,50
+Bag,5,800
+Pencil,30,5
+Bottle,10,120
